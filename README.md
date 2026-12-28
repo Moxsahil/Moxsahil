@@ -48,8 +48,8 @@ Booking and venue management for sports turfs: a NestJS API, a Next.js player si
 ## Tech stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,postgres,redis,mongodb,prisma,tailwind,docker,githubactions,vercel,cloudflare,aws&theme=dark&perline=8" />
-  <img alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, PostgreSQL, Redis, MongoDB, Prisma, Tailwind CSS, Docker, GitHub Actions, Vercel, Cloudflare, AWS" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,postgres,redis,mongodb,prisma,tailwind,docker,githubactions,vercel,cloudflare,aws&theme=light&perline=8" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cnodejs%2Cnestjs%2Cpostgres%2Credis%2Cmongodb%2Cprisma%2Ctailwind%2Cdocker%2Cgithubactions%2Cvercel%2Ccloudflare%2Caws&theme=dark&perline=8" />
+  <img alt="TypeScript, JavaScript, React, Next.js, Node.js, NestJS, PostgreSQL, Redis, MongoDB, Prisma, Tailwind CSS, Docker, GitHub Actions, Vercel, Cloudflare, AWS" src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cnodejs%2Cnestjs%2Cpostgres%2Credis%2Cmongodb%2Cprisma%2Ctailwind%2Cdocker%2Cgithubactions%2Cvercel%2Ccloudflare%2Caws&theme=light&perline=8" />
 </picture>
 
 Also: Yjs (CRDTs), WebSockets, Drizzle ORM, Kysely, React Native, Java.
