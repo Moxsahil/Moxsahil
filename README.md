@@ -104,6 +104,7 @@ class SahilBarak {
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
@@ -111,7 +112,9 @@ class SahilBarak {
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -145,31 +148,50 @@ class SahilBarak {
 
 <br/>
 
-## 🎯 Current Projects
-
-<div align="center">
-
-</div>
+## 🎯 Featured Projects
 
 <table width="100%">
 <tr>
-<td width="50%">
+<td width="33%" valign="top">
 
-### 🔥 Featured Projects
+### 🖌️ [CanvasFlow](https://canvasflowapp.com)
 
-- 💰 **[MOX Finance Tracker](https://github.com/Moxsahil/Mox_Finance_Tracker)** - Full-stack finance management app
-- 🌐 **Portfolio Website** - Personal portfolio with modern design
-- 🎮 **Gaming Projects** - Interactive web games and tools
+Real-time collaborative whiteboard. Custom canvas engine, live co-editing with Yjs CRDTs over WebSockets, and AI diagrams with the Claude API.
+
+- Load-tested at 200 users per board with zero lost updates
+- Board load time cut from 7.6 s to 148 ms
+
+`Next.js` `NestJS` `TypeScript` `Yjs` `PostgreSQL` `Redis`
+
+[Live](https://canvasflowapp.com) · [Code](https://github.com/Moxsahil/canvasflow)
 
 </td>
-<td width="50%">
+<td width="33%" valign="top">
 
-### 🚀 Currently Working On
+### 🧩 [Mox UI](https://moxui.dev)
 
-- 📱 React Native mobile app development
-- ☁️ Learning cloud technologies (AWS, Azure)
-- 🤖 Exploring AI/ML integration in web apps
-- 📚 Contributing to open-source projects
+Open-source registry of animated React components. Each one installs with the shadcn CLI as a single file you own.
+
+- Tuned spring motion, with reduced-motion support
+- Ready for AI tools through `llms.txt`
+
+`React 19` `Tailwind CSS v4` `Motion` `shadcn`
+
+[Live](https://moxui.dev) · [Code](https://github.com/Moxsahil/mox-ui)
+
+</td>
+<td width="33%" valign="top">
+
+### ⚽ [Yoorker](https://github.com/Moxsahil/yoorker)
+
+Turf booking and venue management platform, in development. Players book a slot; owners run bookings, walk-ins and check-in from one calendar.
+
+- 100 parallel requests for one slot: exactly 1 booking, 99 rejected
+- Live slot availability over Server-Sent Events
+
+`NestJS` `Next.js` `PostgreSQL` `Kysely` `pg-boss`
+
+[Code](https://github.com/Moxsahil/yoorker)
 
 </td>
 </tr>
@@ -209,11 +231,11 @@ class SahilBarak {
 <div align="center">
   
   [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MOXGamingYT01)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahil-barak-865063216/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahil-barak/)
   [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/moksshhh_.20/)
   [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dv6G4tP8)
-  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahilbarak01@gmail.com)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://my-portfolio-three-pi-92.vercel.app/)
+  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahilmk01@gmail.com)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://sahilbarak.com)
 
 </div>
 
