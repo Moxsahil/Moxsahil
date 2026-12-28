@@ -170,7 +170,7 @@ Real-time collaborative whiteboard. Custom canvas engine, live co-editing with Y
 
 ### 🧩 [Mox UI](https://moxui.dev)
 
-Open-source registry of animated React components. Each one installs with the shadcn CLI as a single file you own.
+Open-source registry of animated React components that I built and maintain. Each one installs with the shadcn CLI as a single file you own.
 
 - Tuned spring motion, with reduced-motion support
 - Ready for AI tools through `llms.txt`
