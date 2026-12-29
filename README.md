@@ -54,10 +54,6 @@ Booking and venue management for sports turfs: a NestJS API, a Next.js player si
 
 Also: Yjs (CRDTs), WebSockets, Drizzle ORM, Kysely, React Native, Java.
 
-## Contribution activity
-
-![Snake animation of my GitHub contributions](https://github.com/Moxsahil/Moxsahil/blob/output/github-contribution-grid-snake-dark.svg)
-
 ## Get in touch
 
 The quickest way to reach me is [sahilbarak18@gmail.com](mailto:sahilbarak18@gmail.com). You can also find my work at [sahilbarak.com](https://sahilbarak.com) and on [LinkedIn](https://www.linkedin.com/in/sahil-barak/).
